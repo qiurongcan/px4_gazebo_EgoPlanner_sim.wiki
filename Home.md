@@ -1,1 +1,2 @@
-Welcome to the px4_gazebo_EgoPlanner_sim wiki!
+# Px4 在Gazebo和真实环境的下部署
+> 先在Gazebo环境下进行仿真，后在实机上进行实验，便于全面验证算法的可行性
